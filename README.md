@@ -1,6 +1,6 @@
 # Buyer & Seller Cost Estimate
 
-A local-first browser app for preparing printable buyer, cash-buyer, and seller cost estimates. The calculations are translated from `Buyers-Sellers Cost Worksheet - Outside Counties - updated 4.10.25.xlsm`.
+A local-first browser app for preparing printable buyer, cash-buyer, and seller cost estimates.
 
 ## Run it
 
@@ -29,7 +29,7 @@ To start without opening a browser automatically, add `--no-browser`.
 
 The server binds only to `127.0.0.1`, so it is available only on the computer running it. Estimate inputs are sent to that local process for calculation, are not logged or saved by the app, and are not sent to a third-party service. The form also does not persist drafts in browser storage. Printing uses the browser's normal print dialog.
 
-This first version is intentionally local and dependency-free. It can later be hosted for shared agent access or packaged as a desktop app, but either choice needs a separate decision about access control, updates, and whether estimate data should ever be saved.
+This first version is intentionally local and dependency-free. Still deciding - either hosted for shared agent access or packaged as a desktop app, but either choice needs a separate decision about access control, updates, and whether estimate data should ever be saved.
 
 ## Estimate types
 
@@ -39,9 +39,9 @@ This first version is intentionally local and dependency-free. It can later be h
 
 The county selector uses the source workbook's two groups: **Douglas or Sarpy** and **All other counties**. Annual property taxes are entered by the agent; the app does not look up current tax bills.
 
-## Important assumptions to review before customer use
+## Important assumptions I need to review before customer use
 
-This is an estimate tool, not a lender quote, title commitment, closing disclosure, or guarantee. The source workbook's static fee and title-insurance tables are dated April 10, 2025. Confirm that they are still approved and current before using the app with customers. Defaults are kept in `src/buyer_seller_cost_worksheet/calculations.py` for review and updates.
+This is an estimate tool, not a lender quote, title commitment, closing disclosure, or guarantee. The source workbook's static fee and title-insurance tables are dated April 10, 2025. Need to confirm that they are still approved and current before using the app with customers. Defaults are kept in `src/buyer_seller_cost_worksheet/calculations.py` for review and updates.
 
 A few source-workbook inconsistencies are handled deliberately:
 
