@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f3">
+    <title>Buyer &amp; Seller Cost Estimate</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <a class="wordmark" href="/" aria-label="Cost Estimate home">
+          <span class="wordmark-mark" aria-hidden="true">C</span>
+          <span>PROPERTY COST ESTIMATE</span>
+        </a>
+        <div class="header-copy">
+          <p class="eyebrow">A clearer way to plan closing</p>
+          <h1>Buyer &amp; Seller Cost Estimate</h1>
+          <p class="lede">Build a helpful estimate, review the numbers together, and print a clean copy for your customer.</p>
+        </div>
+      </header>
+
+      <main>
+        <nav class="scenario-nav" aria-label="Estimate type">
+          <button class="scenario-button is-active" type="button" data-scenario="buyer" aria-pressed="true">
+            <span class="scenario-number">01</span>
+            <span><strong>Financed buyer</strong><small>Costs and monthly payment</small></span>
+          </button>
+          <button class="scenario-button" type="button" data-scenario="cash" aria-pressed="false">
+            <span class="scenario-number">02</span>
+            <span><strong>Cash buyer</strong><small>Costs and cash to close</small></span>
+          </button>
+          <button class="scenario-button" type="button" data-scenario="seller" aria-pressed="false">
+            <span class="scenario-number">03</span>
+            <span><strong>Seller</strong><small>Estimated sale proceeds</small></span>
+          </button>
+        </nav>
+
+        <div class="workspace">
+          <section class="input-panel" aria-labelledby="input-heading">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Estimate details</p>
+                <h2 id="input-heading">Enter the details</h2>
+              </div>
+              <button id="clear-button" class="text-button" type="button">Clear</button>
+            </div>
+            <p class="panel-intro">The estimate updates as you enter information. Required amounts are marked with an asterisk.</p>
+            <form id="estimate-form" novalidate></form>
+            <div class="assumption-note">
+              <span class="note-icon" aria-hidden="true">i</span>
+              <p><strong>Review the assumptions.</strong> Default fee and title-insurance schedules are carried over from the April 10, 2025 workbook. Confirm current amounts with the lender and title provider.</p>
+            </div>
+          </section>
+
+          <section class="preview-panel" aria-label="Estimate preview">
+            <div class="preview-toolbar">
+              <div>
+                <p class="eyebrow">Customer copy</p>
+                <h2>Print preview</h2>
+              </div>
+              <button id="print-button" class="print-button" type="button" disabled>
+                <span aria-hidden="true">↗</span> Print estimate
+              </button>
+            </div>
+            <div id="estimate-status" class="estimate-status" role="status" aria-live="polite">
+              Enter the price and estimated closing date to start your estimate.
+            </div>
+            <article id="estimate-preview" class="estimate-sheet" aria-live="polite"></article>
+            <p class="screen-disclaimer">This worksheet provides estimates only. It is not a loan offer, closing disclosure, or guarantee of costs.</p>
+          </section>
+        </div>
+      </main>
+
+      <footer class="app-footer">
+        <span>Local estimate tool</span>
+        <span>Your entries are used only to calculate this estimate and are not saved by the app.</span>
+      </footer>
+    </div>
+  </body>
+</html>

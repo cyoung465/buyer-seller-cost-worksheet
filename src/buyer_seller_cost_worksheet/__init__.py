@@ -1,2 +1,8 @@
+"""Browser-based buyer and seller cost estimate tool."""
+
+
 def main() -> None:
-    print("Hello from buyer-seller-cost-worksheet!")
+    """Start the local web application."""
+    from .server import main as run
+
+    run()
